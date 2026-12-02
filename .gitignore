@@ -1,0 +1,3 @@
+__pycache__/
+.pytest_cache/
+register/use_cases_bewertet.csv

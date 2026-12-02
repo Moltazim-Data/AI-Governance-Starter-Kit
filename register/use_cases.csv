@@ -1,0 +1,12 @@
+id,use_case,bereich,personenbezogene_daten,gesundheitsdaten,datentransfer_drittland,automatische_entscheidung,interagiert_mit_personen,erzeugt_inhalte,personalauswahl,leistungsbewertung_mitarbeitende,arbeitszuteilung_nach_verhalten,social_scoring,emotionserkennung_arbeitsplatz,manipulation
+UC-01,Portionsprognose pro Standort,Produktion / Logistik,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein
+UC-02,Speiseplan-Chatbot für Kund:innen,Kundenservice,ja,nein,ja,nein,ja,nein,nein,nein,nein,nein,nein,nein
+UC-03,Allergen-Check für Rezepturen,Qualitätsmanagement,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein
+UC-04,Wissens-Assistent für Küchenteams,Betrieb,nein,nein,nein,nein,ja,nein,nein,nein,nein,nein,nein,nein
+UC-05,Lieferschein- & Rechnungserfassung,Buchhaltung,ja,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein
+UC-06,Texte für Speisepläne & Marketing,Marketing,nein,nein,nein,nein,nein,ja,nein,nein,nein,nein,nein,nein
+UC-07,Dienstplan-Vorschlag nach Auslastung,HR / Betrieb,ja,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein
+UC-08,Vorauswahl von Bewerbungen (Küche),HR,ja,nein,nein,ja,nein,nein,ja,nein,nein,nein,nein,nein
+UC-09,Diät-Zuordnung in Heimen & Spitälern,Gemeinschaftsverpflegung,ja,ja,nein,ja,nein,nein,nein,nein,nein,nein,nein,nein
+UC-10,Auswertung von Gäste-Feedback,Gastronomie,ja,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein,nein
+UC-11,Stimmungserkennung per Kamera (Negativbeispiel),—,ja,nein,nein,nein,nein,nein,nein,nein,nein,nein,ja,nein
