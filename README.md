@@ -1,5 +1,7 @@
 # AI Governance Starter Kit – Food Service & Catering
 
+[![tests](https://github.com/Moltazim-Data/ai-governance-starter-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/ai-governance-starter-kit/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 > Practice project: how a food-service / catering company can introduce AI **safely, compliantly and with real benefit** – a use-case register with EU AI Act risk classes, an AI usage policy, a GDPR checklist and an AI-literacy training.
 
 ⚠️ **Sample data, not legal advice.** Deadlines as of December 2026 (incl. AI Omnibus (EU) 2026/1744). The policy, checklist and training documents are written in **German** for an Austrian company.
@@ -13,6 +15,8 @@
 | Prohibited | Emotion recognition via camera (negative example) |
 
 \* Minimal under the AI Act, but **GDPR Art. 9** (health data) → impact assessment and human confirmation required.
+
+![Use cases by risk class](docs/risk_overview.png)
 
 ## Contents
 | Folder / file | Content |
@@ -32,7 +36,7 @@
 ```bash
 python tool/risk_classifier.py register/use_cases.csv
 python tool/risk_classifier.py register/use_cases.csv --out register/use_cases_bewertet.csv
-pip install pytest && pytest -q
+pip install -r requirements.txt && pytest -q
 ```
 
 ## What I learned
@@ -42,6 +46,9 @@ pip install pytest && pytest -q
 
 ## Tech
 Python 3 (standard library only) · pytest · Excel (openpyxl) · Markdown / Mermaid
+
+## License
+MIT – see [LICENSE](LICENSE). Sample data only.
 
 ---
 
