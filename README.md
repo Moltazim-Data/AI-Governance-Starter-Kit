@@ -1,6 +1,6 @@
 # AI Governance Starter Kit – Food Service & Catering
 
-[![tests](https://github.com/Moltazim-Data/ai-governance-starter-kit/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/ai-governance-starter-kit/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+[![tests](https://github.com/Moltazim-Data/AI-Governance-Starter-Kit/actions/workflows/tests.yml/badge.svg)](https://github.com/Moltazim-Data/AI-Governance-Starter-Kit/actions/workflows/tests.yml) ![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
 
 > Practice project: how a food-service / catering company can introduce AI **safely, compliantly and with real benefit** – a use-case register with EU AI Act risk classes, an AI usage policy, a GDPR checklist and an AI-literacy training.
 
